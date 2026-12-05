@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TT BOOST - Cyber Boy 15</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{background:#000; color:white; font-family:Arial; text-align:center; margin:0;}
+.top{padding:30px 10px; background:linear-gradient(#ff0050, #000);}
+.badge{background:white; color:#ff0050; padding:6px 15px; border-radius:20px; font-weight:bold;}
+.box{background:#1a1a1a; margin:15px; padding:20px; border-radius:20px; border:1px solid #ff0050;}
+.price{font-size:26px; color:#00ff00; font-weight:bold;}
+button{background:#ff0050; color:white; border:none; padding:14px 28px; font-size:18px; border-radius:30px; font-weight:bold; cursor:pointer;}
+button:hover{background:white; color:black;}
+input{padding:12px; width:80%; border-radius:20px; border:none; margin:5px;}
+</style>
+</head>
+<body>
+
+<div class="top">
+<h1>🚀 TT BOOST 🚀</h1>
+<span class="badge">⚡ CYBER BOY 15 ⚡</span>
+<p>TikTok Grow Karanna Best Place Eka! 🇱🇰</p>
+</div>
+
+<p>Ube TikTok Link Eka Dapan 👇</p>
+<input id="link" placeholder="https://tiktok.com/@ube-name">
+<br><br>
+
+<div class="box">
+<h2>👁️ 1000 Views</h2>
+<p class="price">Rs. 100/=</p>
+<button onclick="order('1000 Views - Rs.100')">Order Karanna</button>
+</div>
+
+<div class="box">
+<h2>❤️ 100 Likes</h2>
+<p class="price">Rs. 150/=</p>
+<button onclick="order('100 Likes - Rs.150')">Order Karanna</button>
+</div>
+
+<div class="box">
+<h2>👥 100 Followers</h2>
+<p class="price">Rs. 300/=</p>
+<button onclick="order('100 Followers - Rs.300')">Order Karanna</button>
+</div>
+
+<p id="msg" style="color:#00ff00; font-weight:bold;"></p>
+
+<script>
+function order(item){
+let link = document.getElementById("link").value;
+if(link==""){ alert("Issellama TikTok Link Eka Dapan!"); return; }
+document.getElementById("msg").innerHTML = "✅ " + item + " Order Eka Gaththa!<br>Link: " + link + "<br>WhatsApp eken message ekak yawanna!";
+}
+</script>
+
+</body>
+  </html>
